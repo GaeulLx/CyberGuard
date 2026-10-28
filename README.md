@@ -1,5 +1,7 @@
 # CyberGuard
 
+> Still developing.
+
 CyberGuard is a learning project for a personal security checkup. Version 1 will help people review everyday security habits, understand their results, and choose practical improvements.
 
 ## First milestone: clean project foundation
@@ -44,7 +46,7 @@ git add .
 git commit -m "Describe the change"
 ```
 
-To publish it to GitHub, create an empty repository there and follow GitHub's instructions for adding that remote and pushing this branch. Do not add Firebase keys or other secrets to Git.
+The GitHub repository is connected as `origin`. Do not add Firebase keys or other secrets to Git.
 
 ## Planned next steps
 
